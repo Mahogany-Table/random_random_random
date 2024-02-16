@@ -1,5 +1,5 @@
 [package]
-name = "nab-bugsnag-rs"
+name = "nab_bugsnag_rs"
 version = "0.1.0"
 edition = "2021"
 
