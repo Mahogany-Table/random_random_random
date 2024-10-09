@@ -1,4 +1,4 @@
-use nab_bugsnag_rs::{common::builder::client_builder::ClientBuilder, error::payload::events::enums::severity::Severity};
+use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
 mod utility;
 
 #[test]
