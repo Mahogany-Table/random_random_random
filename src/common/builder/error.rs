@@ -5,9 +5,9 @@ use std::fmt::Display;
 /// Enum describing errors that can be returned from struct builders.
 /// ```
 /// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
-/// use nab_bugsnag_rs::common::traits::sync_decider::SyncDeciderTrait;
+/// use nab_bugsnag_rs::common::traits::builder_trait_sync::BuilderTraitSync;
 /// use nab_bugsnag_rs::common::traits::backend_builder::BackendBuilderTrait;
-/// use nab_bugsnag_rs::common::error::ErrorType::ClientBuildError;
+/// use nab_bugsnag_rs::common::error::ErrorType;
 /// use nab_bugsnag_rs::common::builder::error::BuilderError;
 ///
 /// let builder = ClientBuilder::error().reqwest().blocking();
@@ -18,7 +18,7 @@ use std::fmt::Display;
 ///     },
 ///     Err(err) => {
 ///         match err.error_type {
-///             ClientBuildError(variant) => {
+///             ErrorType::ClientBuildError(variant) => {
 ///                 // Do your error handling and reporting here.
 ///                 match variant {
 ///                     BuilderError::MissingField { context, fields } => {
