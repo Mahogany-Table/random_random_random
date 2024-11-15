@@ -25,6 +25,8 @@ pub struct ClientBuilder;
 impl ClientBuilder {
     /// Return a client builder for the BugSnag error-reporting API using sane
     /// defaults.
+    /// 
+    /// # Example
     /// ```
     /// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
     ///
