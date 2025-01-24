@@ -173,6 +173,7 @@ impl RequestBuilder {
     /// 
     /// ```
     /// use nab_bugsnag_rs::error::payload::events::request::Request;
+    /// use std::collections::HashMap;
     /// 
     /// let test_headers: HashMap<String, String> = [(
     ///     "Header".to_string(),
