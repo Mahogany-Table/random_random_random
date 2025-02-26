@@ -44,3 +44,38 @@ pub mod error;
 /// };
 /// ```
 pub mod traits;
+
+/// Convenient bundle of traits necessary for building API clients.
+/// 
+/// ```
+/// use nab_bugsnag_rs::common::bundle::*;
+///
+/// // You can also choose to individually import the items found in the
+/// // bundle
+/// //
+/// // use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
+/// // use nab_bugsnag_rs::common::traits::decider_trait_async::DeciderTraitAsync;
+/// // use nab_bugsnag_rs::common::traits::client_trait_async::ClientTraitAsync;
+/// // use nab_bugsnag_rs::common::traits::backend_builder_trait_async::BackendBuilderTraitAsync;
+/// //
+/// // use nab_bugsnag_rs::common::traits::decider_trait_sync::DeciderTraitSync;
+/// // use nab_bugsnag_rs::common::traits::client_trait_sync::ClientTraitSync;
+/// // use nab_bugsnag_rs::common::traits::backend_builder_trait_sync::BackendBuilderTraitSync;
+/// ```
+pub mod bundle {
+    pub use crate::common::builder::client_builder::ClientBuilder;
+
+    #[cfg(feature = "async")]
+    pub use crate::common::traits::decider_trait_async::DeciderTraitAsync;
+    #[cfg(feature = "async")]
+    pub use crate::common::traits::client_trait_async::ClientTraitAsync;
+    #[cfg(feature = "async")]
+    pub use crate::common::traits::backend_builder_trait_async::BackendBuilderTraitAsync;
+
+    #[cfg(feature = "sync")]
+    pub use crate::common::traits::decider_trait_sync::DeciderTraitSync;
+    #[cfg(feature = "sync")]
+    pub use crate::common::traits::client_trait_sync::ClientTraitSync;
+    #[cfg(feature = "sync")]
+    pub use crate::common::traits::backend_builder_trait_sync::BackendBuilderTraitSync;
+}

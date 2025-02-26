@@ -7,11 +7,7 @@ use crate::{common::{error::Error, traits::client_trait_async::ClientTraitAsync}
 /// Asynchronous Reqwest client for the BugSnag Session API.
 /// 
 /// ```
-/// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
-/// use nab_bugsnag_rs::common::traits::decider_trait_async::DeciderTraitAsync;
-/// use nab_bugsnag_rs::common::traits::backend_builder_trait_async::{
-///     BackendBuilderTraitAsync
-/// };
+/// use nab_bugsnag_rs::common::bundle::*;
 ///
 /// let mut session_client_builder = ClientBuilder::session();
 ///

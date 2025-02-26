@@ -66,9 +66,7 @@ impl BackendBuilderTraitAsync<ReqwestErrorAsync, Error> for ClientBuilderReqwest
     /// for missing fields needed to properly send the requests.
     ///
     /// ```
-    /// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
-    /// use nab_bugsnag_rs::common::traits::decider_trait_async::DeciderTraitAsync;
-    /// use nab_bugsnag_rs::common::traits::backend_builder_trait_async::BackendBuilderTraitAsync;
+    /// use nab_bugsnag_rs::common::bundle::*;
     ///
     /// let mut error_builder = ClientBuilder::error();
     ///

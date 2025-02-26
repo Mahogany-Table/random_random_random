@@ -98,10 +98,7 @@ pub trait ClientTraitAsync
     /// // This requires the async feature to be enabled
     /// // This requires the reqwest feature to be enabled
     ///
-    /// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
-    /// use nab_bugsnag_rs::common::traits::client_trait_async::ClientTraitAsync;
-    /// use nab_bugsnag_rs::common::traits::backend_builder_trait_async::BackendBuilderTraitAsync;
-    /// use nab_bugsnag_rs::common::traits::decider_trait_async::DeciderTraitAsync;
+    /// use nab_bugsnag_rs::common::bundle::*;
     /// 
     /// # #[cfg(feature = "async")]
     /// # tokio::runtime::Builder::new_current_thread()

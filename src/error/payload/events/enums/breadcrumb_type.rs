@@ -8,7 +8,7 @@ use serde::Serialize;
 /// 
 /// 
 /// ```
-/// use nab_bugsnag_rs::error::payload::events::enums::breadcrumb_type::BreadcrumbType;
+/// use nab_bugsnag_rs::error::payload::events::enums::BreadcrumbType;
 /// 
 /// let breadcrumb_type_variant = BreadcrumbType::Process;
 ///

@@ -8,7 +8,7 @@ use serde::Serialize;
 /// 
 /// 
 /// ```
-/// use nab_bugsnag_rs::error::payload::events::enums::runtime_type::RuntimeType;
+/// use nab_bugsnag_rs::error::payload::events::enums::RuntimeType;
 /// 
 /// let runtime_type_variant = RuntimeType::NodeJs;
 ///
