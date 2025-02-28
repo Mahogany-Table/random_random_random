@@ -63,13 +63,13 @@ where
     /// 
     /// use nab_bugsnag_rs::common::error::ErrorStack;
     /// # #[cfg(norun)]
-    /// use nab_bugsnag_rs::session::payload::{Payload, App, notifier::Notifier};
-    /// # use nab_bugsnag_rs::session::payload::{App, notifier::Notifier};
+    /// use nab_bugsnag_rs::session::payload::{Payload, App, notifier::Notifier, device::Device};
+    /// # use nab_bugsnag_rs::session::payload::{App, notifier::Notifier, device::Device};
     /// use nab_bugsnag_rs::common::traits::backend_builder_trait_async::BackendBuilderTraitAsync;
     /// use ureq::{AgentBuilder, Response};
     /// 
     /// # use nab_bugsnag_rs::session::payload::{
-    /// #     device::Device,
+    /// #     
     /// #     sessions::Session,
     /// #     session_counts::session_count::SessionCount
     /// # };

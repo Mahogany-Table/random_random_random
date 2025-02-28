@@ -18,7 +18,7 @@ use super::user::User;
 /// let session = Session {
 ///   id: "Session ID".to_string()
 ///   , started_at: chrono::Utc::now()
-///   , user: Some(nab_bugsnag_rs::session::payload::sessions::user::User {
+///   , user: Some(nab_bugsnag_rs::session::payload::sessions::User {
 ///     id: Some("a_user_id".to_string())
 ///     , name: Some("A User".to_string())
 ///     , email: Some("auser@somedomain.host".to_string())
@@ -60,7 +60,7 @@ impl Session {
   /// [Session] structs.
   /// 
   /// ```
-  /// use nab_bugsnag_rs::session::payload::sessions::session::Session;
+  /// use nab_bugsnag_rs::session::payload::sessions::Session;
   /// 
   /// let mut builder = Session::builder();
   /// ```
@@ -72,7 +72,7 @@ impl Session {
 /// Builder struct used to generate [Session] structs.
 /// 
 /// ```
-/// use nab_bugsnag_rs::session::payload::sessions::session::Session;
+/// use nab_bugsnag_rs::session::payload::sessions::Session;
 /// 
 /// let mut sb = Session::builder();
 /// sb.set_id("session_id")
@@ -96,7 +96,7 @@ impl SessionBuilder {
   /// Set the ID of this session.
   /// 
   /// ```
-  /// use nab_bugsnag_rs::session::payload::sessions::session::Session;
+  /// use nab_bugsnag_rs::session::payload::sessions::Session;
   ///
   /// let mut sb = Session::builder();
   /// sb.set_id("session_id");
@@ -110,7 +110,7 @@ impl SessionBuilder {
   /// Set the time that this session started.
   /// 
   /// ```
-  /// use nab_bugsnag_rs::session::payload::sessions::session::Session;
+  /// use nab_bugsnag_rs::session::payload::sessions::Session;
   ///
   /// let mut sb = Session::builder();
   /// sb.set_started_at(chrono::Utc::now());
@@ -124,8 +124,8 @@ impl SessionBuilder {
   /// Attach a [User] struct to the [Session].
   /// 
   /// ```
-  /// use nab_bugsnag_rs::session::payload::sessions::session::Session;
-  /// use nab_bugsnag_rs::session::payload::sessions::user::User;
+  /// use nab_bugsnag_rs::session::payload::sessions::Session;
+  /// use nab_bugsnag_rs::session::payload::sessions::User;
   ///
   /// let mut sb = Session::builder();
   /// sb.set_user(User {
@@ -143,8 +143,8 @@ impl SessionBuilder {
   /// Build and return a [Session] struct.
   /// 
   /// ```
-  /// use nab_bugsnag_rs::session::payload::sessions::session::Session;
-  /// use nab_bugsnag_rs::session::payload::sessions::user::User;
+  /// use nab_bugsnag_rs::session::payload::sessions::Session;
+  /// use nab_bugsnag_rs::session::payload::sessions::User;
   /// 
   /// let mut sb = Session::builder();
   /// 

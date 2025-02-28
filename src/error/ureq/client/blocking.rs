@@ -44,7 +44,7 @@ impl ClientTraitSync for UreqErrorSync {
     /// use nab_bugsnag_rs::common::builder::client_builder::ClientBuilder;
     /// use nab_bugsnag_rs::common::traits::backend_builder_trait_sync::BackendBuilderTraitSync;
     /// use nab_bugsnag_rs::common::traits::client_trait_sync::ClientTraitSync;
-    /// use nab_bugsnag_rs::error::payload::Notifier;
+    /// use nab_bugsnag_rs::error::payload::notifier::Notifier;
     /// 
     /// let mut builder = ClientBuilder::error();
     /// // Use the configure() function to easily configure the client with
